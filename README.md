@@ -67,7 +67,7 @@ Inventory Dashboard & Reports
 
 
 
-##🚀 Getting Started
+## 🚀 Getting Started
 1. Clone the Repository
 git clone https://github.com/AshnaKazii/Stockpulse.git
 cd Stockpulse
