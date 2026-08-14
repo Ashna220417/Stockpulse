@@ -64,6 +64,7 @@ Inventory Dashboard & Reports
           ↓
  Recovery Decisions
 
+```
 ---
 ##🚀 Getting Started
 1. Clone the Repository
