@@ -63,6 +63,7 @@ Dead Stock Risk Identification
 Inventory Dashboard & Reports
           ↓
  Recovery Decisions
+```
 
 
 
