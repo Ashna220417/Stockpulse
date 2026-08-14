@@ -65,7 +65,8 @@ Inventory Dashboard & Reports
  Recovery Decisions
 
 ```
----
+
+
 ##🚀 Getting Started
 1. Clone the Repository
 git clone https://github.com/AshnaKazii/Stockpulse.git
@@ -80,7 +81,7 @@ pip install -r requirements.txt
 
 5. Run the Application : Start the main Python application according to the project configuration.
 
-``
+
 ## 👥 Contributors
 
 - **Ashna Kazi**
